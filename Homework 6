@@ -99,3 +99,9 @@ models <- list(
   "M 2" = lm(age_diff ~ educ_diff + I(educ_diff^2) + I(educ_diff^3), data = acs2021_couples) ) 
 
 modelsummary(models, stars = TRUE)
+
+2) Conclusion
+We analyzed how education differences between partners relate to age gaps using 2021 ACS couples data. 
+After calculating age_diff and converting education levels into numeric values, we focused on working-age individuals employed full-time.
+We then estimated two models: one with a linear education difference (m1) and another adding squared and cubic terms (m2). 
+The linear effect was weakly positive, but the Wald test showed that the nonlinear model fit significantly better, suggesting a more complex relationship between education and age differences among couples.
